@@ -1,0 +1,18 @@
+﻿One Kick Heroes Academy — Summary Report
+Generated: 2025-10-21 17:08:34
+
+Total Heroes: 6
+Average Age: 23.83
+Average Exam Score: 65.67
+
+Rank counts:
+  S-Rank: 2
+  A-Rank: 1
+  B-Rank: 2
+  C-Rank: 1
+
+Notes:
+S-Rank: Finals Week (threat to the entire academy)
+A-Rank: Midterm Madness (threat to a department)
+B-Rank: Group Project Gone Wrong (threat to a study group)
+C-Rank: Pop Quiz (potential threat to an individual student)

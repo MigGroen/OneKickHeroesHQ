@@ -1,0 +1,7 @@
+﻿HeroID,Name,Age,Superpower,ExamScore,Rank,ThreatLevel
+1,Migal,21,Super Strength,67,A-Rank,Midterm Madness (threat to a department)
+2,iman,24,Flexibility,96,S-Rank,Finals Week (threat to the entire academy)
+3,Alex,24,Shape Shifting,55,B-Rank,Group Project Gone Wrong (threat to a study group)
+4,Peter,17,Shape Shifting,47,B-Rank,Group Project Gone Wrong (threat to a study group)
+5,Liam,18,Time Travel,32,C-Rank,Pop Quiz (potential threat to an individual student)
+6,Andre,39,Acidic Spit,97,S-Rank,Finals Week (threat to the entire academy)

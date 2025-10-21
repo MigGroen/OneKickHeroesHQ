@@ -1,0 +1,98 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Migal\\source\\repos\\OneKickHeroesHQ\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B42CE4C-6FCD-49EC-896E-3A4988878D8C}|OneKickHeroesHQ\\OneKickHeroesHQ.csproj|c:\\users\\migal\\source\\repos\\onekickheroeshq\\onekickheroeshq\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B42CE4C-6FCD-49EC-896E-3A4988878D8C}|OneKickHeroesHQ\\OneKickHeroesHQ.csproj|solutionrelative:onekickheroeshq\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B42CE4C-6FCD-49EC-896E-3A4988878D8C}|OneKickHeroesHQ\\OneKickHeroesHQ.csproj|C:\\Users\\Migal\\source\\repos\\OneKickHeroesHQ\\onekickheroeshq\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B42CE4C-6FCD-49EC-896E-3A4988878D8C}|OneKickHeroesHQ\\OneKickHeroesHQ.csproj|solutionrelative:onekickheroeshq\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B42CE4C-6FCD-49EC-896E-3A4988878D8C}|OneKickHeroesHQ\\OneKickHeroesHQ.csproj|C:\\Users\\Migal\\source\\repos\\OneKickHeroesHQ\\onekickheroeshq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B42CE4C-6FCD-49EC-896E-3A4988878D8C}|OneKickHeroesHQ\\OneKickHeroesHQ.csproj|solutionrelative:onekickheroeshq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B42CE4C-6FCD-49EC-896E-3A4988878D8C}|OneKickHeroesHQ\\OneKickHeroesHQ.csproj|C:\\Users\\Migal\\source\\repos\\OneKickHeroesHQ\\onekickheroeshq\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0B42CE4C-6FCD-49EC-896E-3A4988878D8C}|OneKickHeroesHQ\\OneKickHeroesHQ.csproj|solutionrelative:onekickheroeshq\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|OneKickHeroesHQ||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Migal\\source\\repos\\OneKickHeroesHQ\\OneKickHeroesHQ\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "OneKickHeroesHQ\\MainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Migal\\source\\repos\\OneKickHeroesHQ\\OneKickHeroesHQ\\MainForm.Designer.cs",
+              "RelativeToolTip": "OneKickHeroesHQ\\MainForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T12:20:58.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OneKickHeroesHQ",
+              "DocumentMoniker": "C:\\Users\\Migal\\source\\repos\\OneKickHeroesHQ\\OneKickHeroesHQ\\OneKickHeroesHQ.csproj",
+              "RelativeDocumentMoniker": "OneKickHeroesHQ\\OneKickHeroesHQ.csproj",
+              "ToolTip": "C:\\Users\\Migal\\source\\repos\\OneKickHeroesHQ\\OneKickHeroesHQ\\OneKickHeroesHQ.csproj",
+              "RelativeToolTip": "OneKickHeroesHQ\\OneKickHeroesHQ.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-21T12:17:18.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\Migal\\source\\repos\\OneKickHeroesHQ\\OneKickHeroesHQ\\MainForm.cs",
+              "RelativeDocumentMoniker": "OneKickHeroesHQ\\MainForm.cs",
+              "ToolTip": "C:\\Users\\Migal\\source\\repos\\OneKickHeroesHQ\\OneKickHeroesHQ\\MainForm.cs*",
+              "RelativeToolTip": "OneKickHeroesHQ\\MainForm.cs*",
+              "ViewState": "AgIAAGoCAAAAAAAAAAAswHICAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T12:13:21.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Migal\\source\\repos\\OneKickHeroesHQ\\OneKickHeroesHQ\\Program.cs",
+              "RelativeDocumentMoniker": "OneKickHeroesHQ\\Program.cs",
+              "ToolTip": "C:\\Users\\Migal\\source\\repos\\OneKickHeroesHQ\\OneKickHeroesHQ\\Program.cs",
+              "RelativeToolTip": "OneKickHeroesHQ\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T12:12:42.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Migal\\source\\repos\\OneKickHeroesHQ\\OneKickHeroesHQ\\MainForm.cs",
+              "RelativeDocumentMoniker": "OneKickHeroesHQ\\MainForm.cs",
+              "ToolTip": "C:\\Users\\Migal\\source\\repos\\OneKickHeroesHQ\\OneKickHeroesHQ\\MainForm.cs [Design]",
+              "RelativeToolTip": "OneKickHeroesHQ\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T12:12:34.193Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

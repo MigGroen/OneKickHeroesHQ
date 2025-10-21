@@ -1,0 +1,10 @@
+C:\Users\Migal\source\repos\OneKickHeroesHQ\OneKickHeroesHQ\obj\Debug\OneKickHeroesHQ.csproj.AssemblyReference.cache
+C:\Users\Migal\source\repos\OneKickHeroesHQ\OneKickHeroesHQ\obj\Debug\OneKickHeroesHQ.Hero.resources
+C:\Users\Migal\source\repos\OneKickHeroesHQ\OneKickHeroesHQ\obj\Debug\OneKickHeroesHQ.Properties.Resources.resources
+C:\Users\Migal\source\repos\OneKickHeroesHQ\OneKickHeroesHQ\obj\Debug\OneKickHeroesHQ.csproj.GenerateResource.cache
+C:\Users\Migal\source\repos\OneKickHeroesHQ\OneKickHeroesHQ\obj\Debug\OneKickHeroesHQ.csproj.CoreCompileInputs.cache
+C:\Users\Migal\source\repos\OneKickHeroesHQ\OneKickHeroesHQ\bin\Debug\OneKickHeroesHQ.exe.config
+C:\Users\Migal\source\repos\OneKickHeroesHQ\OneKickHeroesHQ\bin\Debug\OneKickHeroesHQ.exe
+C:\Users\Migal\source\repos\OneKickHeroesHQ\OneKickHeroesHQ\bin\Debug\OneKickHeroesHQ.pdb
+C:\Users\Migal\source\repos\OneKickHeroesHQ\OneKickHeroesHQ\obj\Debug\OneKickHeroesHQ.exe
+C:\Users\Migal\source\repos\OneKickHeroesHQ\OneKickHeroesHQ\obj\Debug\OneKickHeroesHQ.pdb
